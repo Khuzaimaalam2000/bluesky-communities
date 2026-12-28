@@ -15,7 +15,7 @@ One full day of the live stream: Tue 22 Dec 2026, 10 AM to Wed 23 Dec, 10 AM (Ch
 
 | | |
 |---|---|
-| Events streamed | 30 million: 3.4M posts, 20.4M likes, 3.2M reposts, 1.5M replies |
+| Interactions streamed | 27 million: 20.4M likes, 3.4M posts (1.5M of them replies), 3.2M reposts |
 | Accounts seen | 994,166 |
 | Interaction graph | 649,576 accounts, 5.9M links (after dropping one-link accounts) |
 | Communities found | 744; the largest 20 hold 96.6% of the graph |
