@@ -1,0 +1,5494 @@
+{
+ "generated": "2026-12-28T18:33:36Z",
+ "window": {
+  "start": 499432,
+  "end": 499455,
+  "hours": 24
+ },
+ "totals": {
+  "posts": 3389586,
+  "likes": 20365866,
+  "reposts": 3151015,
+  "replies": 1535056,
+  "like_sample": 0.25,
+  "accounts_seen": 994166,
+  "graph_accounts": 649576,
+  "graph_links": 5919557,
+  "communities_found": 744,
+  "covered": 0.966
+ },
+ "method": {
+  "resolution": 1.0,
+  "min_size": 100,
+  "k_anon": 10,
+  "seeds": 5,
+  "nmi_mean": 0.916,
+  "growth_ready": false
+ },
+ "communities": [
+  {
+   "id": 0,
+   "size": 172222,
+   "label": "#furry · #art · game",
+   "posters": 34682,
+   "adult": false,
+   "main_lang": "English",
+   "tags": [
+    {
+     "term": "furry",
+     "accounts": 287,
+     "lift": 4.2
+    },
+    {
+     "term": "art",
+     "accounts": 393,
+     "lift": 2.7
+    },
+    {
+     "term": "furryart",
+     "accounts": 212,
+     "lift": 4.7
+    },
+    {
+     "term": "oc",
+     "accounts": 203,
+     "lift": 3.7
+    },
+    {
+     "term": "digitalart",
+     "accounts": 154,
+     "lift": 3.1
+    },
+    {
+     "term": "brushweek2026",
+     "accounts": 113,
+     "lift": 4.3
+    },
+    {
+     "term": "fanart",
+     "accounts": 103,
+     "lift": 3.6
+    },
+    {
+     "term": "ocsky",
+     "accounts": 68,
+     "lift": 4.2
+    }
+   ],
+   "words": [
+    {
+     "term": "art",
+     "accounts": 1545,
+     "lift": 2.4
+    },
+    {
+     "term": "game",
+     "accounts": 1348,
+     "lift": 1.8
+    },
+    {
+     "term": "zelda",
+     "accounts": 662,
+     "lift": 2.5
+    },
+    {
+     "term": "cute",
+     "accounts": 746,
+     "lift": 2.2
+    },
+    {
+     "term": "draw",
+     "accounts": 520,
+     "lift": 3.0
+    },
+    {
+     "term": "gonna",
+     "accounts": 962,
+     "lift": 1.8
+    },
+    {
+     "term": "furry",
+     "accounts": 400,
+     "lift": 3.8
+    },
+    {
+     "term": "character",
+     "accounts": 618,
+     "lift": 2.0
+    },
+    {
+     "term": "drawing",
+     "accounts": 378,
+     "lift": 3.0
+    },
+    {
+     "term": "wanna",
+     "accounts": 525,
+     "lift": 2.1
+    }
+   ],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.899
+    },
+    {
+     "lang": "ja",
+     "share": 0.029
+    },
+    {
+     "lang": "es",
+     "share": 0.021
+    }
+   ],
+   "insularity": 0.753,
+   "stability": 0.965,
+   "growth": null,
+   "peak_hour": 5,
+   "swing": 1.62,
+   "clock": [
+    0.27753,
+    0.277833,
+    0.268221,
+    0.265758,
+    0.279585,
+    0.289575,
+    0.270774,
+    0.23606,
+    0.20883,
+    0.194572,
+    0.182198,
+    0.178541,
+    0.180802,
+    0.189833,
+    0.200203,
+    0.213488,
+    0.234975,
+    0.244846,
+    0.251338,
+    0.256229,
+    0.256681,
+    0.25196,
+    0.255605,
+    0.264224
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.23497,
+     "active": 24162
+    },
+    {
+     "h": 499433,
+     "share": 0.24485,
+     "active": 29595
+    },
+    {
+     "h": 499434,
+     "share": 0.25134,
+     "active": 30520
+    },
+    {
+     "h": 499435,
+     "share": 0.25623,
+     "active": 30904
+    },
+    {
+     "h": 499436,
+     "share": 0.25668,
+     "active": 30868
+    },
+    {
+     "h": 499437,
+     "share": 0.25196,
+     "active": 30752
+    },
+    {
+     "h": 499438,
+     "share": 0.2556,
+     "active": 28618
+    },
+    {
+     "h": 499439,
+     "share": 0.26422,
+     "active": 29736
+    },
+    {
+     "h": 499440,
+     "share": 0.27753,
+     "active": 28658
+    },
+    {
+     "h": 499441,
+     "share": 0.27783,
+     "active": 27396
+    },
+    {
+     "h": 499442,
+     "share": 0.26822,
+     "active": 26511
+    },
+    {
+     "h": 499443,
+     "share": 0.26576,
+     "active": 24720
+    },
+    {
+     "h": 499444,
+     "share": 0.27959,
+     "active": 22990
+    },
+    {
+     "h": 499445,
+     "share": 0.28957,
+     "active": 21335
+    },
+    {
+     "h": 499446,
+     "share": 0.27077,
+     "active": 18541
+    },
+    {
+     "h": 499447,
+     "share": 0.23606,
+     "active": 15774
+    },
+    {
+     "h": 499448,
+     "share": 0.20883,
+     "active": 14063
+    },
+    {
+     "h": 499449,
+     "share": 0.19457,
+     "active": 12954
+    },
+    {
+     "h": 499450,
+     "share": 0.1822,
+     "active": 12529
+    },
+    {
+     "h": 499451,
+     "share": 0.17854,
+     "active": 13700
+    },
+    {
+     "h": 499452,
+     "share": 0.1808,
+     "active": 16048
+    },
+    {
+     "h": 499453,
+     "share": 0.18983,
+     "active": 19171
+    },
+    {
+     "h": 499454,
+     "share": 0.2002,
+     "active": 22285
+    },
+    {
+     "h": 499455,
+     "share": 0.21349,
+     "active": 25084
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "size": 113694,
+   "label": "#totp · #tcmparty · had",
+   "posters": 39402,
+   "adult": false,
+   "main_lang": "English",
+   "tags": [
+    {
+     "term": "totp",
+     "accounts": 51,
+     "lift": 3.2
+    },
+    {
+     "term": "tcmparty",
+     "accounts": 18,
+     "lift": 3.7
+    },
+    {
+     "term": "aew",
+     "accounts": 17,
+     "lift": 3.1
+    },
+    {
+     "term": "cillamas",
+     "accounts": 14,
+     "lift": 3.6
+    },
+    {
+     "term": "pwhl",
+     "accounts": 16,
+     "lift": 2.7
+    },
+    {
+     "term": "sjsharks",
+     "accounts": 11,
+     "lift": 3.5
+    },
+    {
+     "term": "lgrw",
+     "accounts": 11,
+     "lift": 3.5
+    },
+    {
+     "term": "meetmeinstlouis",
+     "accounts": 10,
+     "lift": 3.5
+    }
+   ],
+   "words": [
+    {
+     "term": "had",
+     "accounts": 2936,
+     "lift": 1.5
+    },
+    {
+     "term": "that's",
+     "accounts": 1774,
+     "lift": 1.5
+    },
+    {
+     "term": "lot",
+     "accounts": 1539,
+     "lift": 1.6
+    },
+    {
+     "term": "actually",
+     "accounts": 1571,
+     "lift": 1.6
+    },
+    {
+     "term": "movie",
+     "accounts": 1351,
+     "lift": 1.7
+    },
+    {
+     "term": "use",
+     "accounts": 1424,
+     "lift": 1.6
+    },
+    {
+     "term": "pangram",
+     "accounts": 509,
+     "lift": 3.6
+    },
+    {
+     "term": "eastwood",
+     "accounts": 1006,
+     "lift": 1.8
+    },
+    {
+     "term": "clint",
+     "accounts": 1059,
+     "lift": 1.7
+    },
+    {
+     "term": "bad",
+     "accounts": 1330,
+     "lift": 1.5
+    }
+   ],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.982
+    },
+    {
+     "lang": "de",
+     "share": 0.004
+    },
+    {
+     "lang": "ar",
+     "share": 0.003
+    }
+   ],
+   "insularity": 0.588,
+   "stability": 0.935,
+   "growth": null,
+   "peak_hour": 2,
+   "swing": 1.78,
+   "clock": [
+    0.201509,
+    0.210291,
+    0.22067,
+    0.205575,
+    0.197205,
+    0.175713,
+    0.152671,
+    0.134641,
+    0.125687,
+    0.124788,
+    0.12416,
+    0.133541,
+    0.150766,
+    0.168484,
+    0.184661,
+    0.194032,
+    0.20227,
+    0.20525,
+    0.203434,
+    0.202759,
+    0.198581,
+    0.197966,
+    0.197156,
+    0.197173
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.20227,
+     "active": 20799
+    },
+    {
+     "h": 499433,
+     "share": 0.20525,
+     "active": 24809
+    },
+    {
+     "h": 499434,
+     "share": 0.20343,
+     "active": 24703
+    },
+    {
+     "h": 499435,
+     "share": 0.20276,
+     "active": 24455
+    },
+    {
+     "h": 499436,
+     "share": 0.19858,
+     "active": 23881
+    },
+    {
+     "h": 499437,
+     "share": 0.19797,
+     "active": 24162
+    },
+    {
+     "h": 499438,
+     "share": 0.19716,
+     "active": 22074
+    },
+    {
+     "h": 499439,
+     "share": 0.19717,
+     "active": 22190
+    },
+    {
+     "h": 499440,
+     "share": 0.20151,
+     "active": 20808
+    },
+    {
+     "h": 499441,
+     "share": 0.21029,
+     "active": 20736
+    },
+    {
+     "h": 499442,
+     "share": 0.22067,
+     "active": 21811
+    },
+    {
+     "h": 499443,
+     "share": 0.20558,
+     "active": 19122
+    },
+    {
+     "h": 499444,
+     "share": 0.19721,
+     "active": 16216
+    },
+    {
+     "h": 499445,
+     "share": 0.17571,
+     "active": 12946
+    },
+    {
+     "h": 499446,
+     "share": 0.15267,
+     "active": 10454
+    },
+    {
+     "h": 499447,
+     "share": 0.13464,
+     "active": 8997
+    },
+    {
+     "h": 499448,
+     "share": 0.12569,
+     "active": 8464
+    },
+    {
+     "h": 499449,
+     "share": 0.12479,
+     "active": 8308
+    },
+    {
+     "h": 499450,
+     "share": 0.12416,
+     "active": 8538
+    },
+    {
+     "h": 499451,
+     "share": 0.13354,
+     "active": 10247
+    },
+    {
+     "h": 499452,
+     "share": 0.15077,
+     "active": 13382
+    },
+    {
+     "h": 499453,
+     "share": 0.16848,
+     "active": 17015
+    },
+    {
+     "h": 499454,
+     "share": 0.18466,
+     "active": 20555
+    },
+    {
+     "h": 499455,
+     "share": 0.19403,
+     "active": 22798
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "size": 99118,
+   "label": "#trump · #ukraine · congress",
+   "posters": 29937,
+   "adult": false,
+   "main_lang": "English",
+   "tags": [
+    {
+     "term": "trump",
+     "accounts": 89,
+     "lift": 4.0
+    },
+    {
+     "term": "ukraine",
+     "accounts": 57,
+     "lift": 3.7
+    },
+    {
+     "term": "epsteinfiles",
+     "accounts": 38,
+     "lift": 4.6
+    },
+    {
+     "term": "abolishice",
+     "accounts": 27,
+     "lift": 4.9
+    },
+    {
+     "term": "blues",
+     "accounts": 27,
+     "lift": 4.2
+    },
+    {
+     "term": "resist",
+     "accounts": 21,
+     "lift": 4.8
+    },
+    {
+     "term": "epstein",
+     "accounts": 22,
+     "lift": 4.3
+    },
+    {
+     "term": "redcross",
+     "accounts": 23,
+     "lift": 3.3
+    }
+   ],
+   "words": [
+    {
+     "term": "trump",
+     "accounts": 3652,
+     "lift": 4.1
+    },
+    {
+     "term": "congress",
+     "accounts": 998,
+     "lift": 4.2
+    },
+    {
+     "term": "cross",
+     "accounts": 939,
+     "lift": 3.6
+    },
+    {
+     "term": "president",
+     "accounts": 854,
+     "lift": 3.7
+    },
+    {
+     "term": "red",
+     "accounts": 1082,
+     "lift": 2.5
+    },
+    {
+     "term": "war",
+     "accounts": 868,
+     "lift": 3.1
+    },
+    {
+     "term": "ukraine",
+     "accounts": 638,
+     "lift": 4.5
+    },
+    {
+     "term": "government",
+     "accounts": 830,
+     "lift": 3.2
+    },
+    {
+     "term": "country",
+     "accounts": 834,
+     "lift": 3.1
+    },
+    {
+     "term": "american",
+     "accounts": 815,
+     "lift": 2.9
+    }
+   ],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.969
+    },
+    {
+     "lang": "cs",
+     "share": 0.007
+    },
+    {
+     "lang": "de",
+     "share": 0.005
+    }
+   ],
+   "insularity": 0.758,
+   "stability": 0.952,
+   "growth": null,
+   "peak_hour": 2,
+   "swing": 1.93,
+   "clock": [
+    0.167488,
+    0.168022,
+    0.170923,
+    0.158003,
+    0.148865,
+    0.128385,
+    0.109282,
+    0.099623,
+    0.092067,
+    0.088619,
+    0.100558,
+    0.113719,
+    0.129709,
+    0.144154,
+    0.151143,
+    0.151809,
+    0.160705,
+    0.160012,
+    0.159565,
+    0.156031,
+    0.154975,
+    0.154386,
+    0.15758,
+    0.158929
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.16071,
+     "active": 16525
+    },
+    {
+     "h": 499433,
+     "share": 0.16001,
+     "active": 19341
+    },
+    {
+     "h": 499434,
+     "share": 0.15957,
+     "active": 19376
+    },
+    {
+     "h": 499435,
+     "share": 0.15603,
+     "active": 18819
+    },
+    {
+     "h": 499436,
+     "share": 0.15498,
+     "active": 18637
+    },
+    {
+     "h": 499437,
+     "share": 0.15439,
+     "active": 18843
+    },
+    {
+     "h": 499438,
+     "share": 0.15758,
+     "active": 17643
+    },
+    {
+     "h": 499439,
+     "share": 0.15893,
+     "active": 17886
+    },
+    {
+     "h": 499440,
+     "share": 0.16749,
+     "active": 17295
+    },
+    {
+     "h": 499441,
+     "share": 0.16802,
+     "active": 16568
+    },
+    {
+     "h": 499442,
+     "share": 0.17092,
+     "active": 16894
+    },
+    {
+     "h": 499443,
+     "share": 0.158,
+     "active": 14697
+    },
+    {
+     "h": 499444,
+     "share": 0.14886,
+     "active": 12241
+    },
+    {
+     "h": 499445,
+     "share": 0.12838,
+     "active": 9459
+    },
+    {
+     "h": 499446,
+     "share": 0.10928,
+     "active": 7483
+    },
+    {
+     "h": 499447,
+     "share": 0.09962,
+     "active": 6657
+    },
+    {
+     "h": 499448,
+     "share": 0.09207,
+     "active": 6200
+    },
+    {
+     "h": 499449,
+     "share": 0.08862,
+     "active": 5900
+    },
+    {
+     "h": 499450,
+     "share": 0.10056,
+     "active": 6915
+    },
+    {
+     "h": 499451,
+     "share": 0.11372,
+     "active": 8726
+    },
+    {
+     "h": 499452,
+     "share": 0.12971,
+     "active": 11513
+    },
+    {
+     "h": 499453,
+     "share": 0.14415,
+     "active": 14558
+    },
+    {
+     "h": 499454,
+     "share": 0.15114,
+     "active": 16824
+    },
+    {
+     "h": 499455,
+     "share": 0.15181,
+     "active": 17837
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "size": 50092,
+   "label": "Adult content",
+   "posters": 8233,
+   "adult": true,
+   "main_lang": "English",
+   "tags": [],
+   "words": [],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.818
+    },
+    {
+     "lang": "es",
+     "share": 0.039
+    },
+    {
+     "lang": "fr",
+     "share": 0.034
+    }
+   ],
+   "insularity": 0.819,
+   "stability": 0.945,
+   "growth": null,
+   "peak_hour": 13,
+   "swing": 1.2,
+   "clock": [
+    0.052789,
+    0.049439,
+    0.049828,
+    0.051872,
+    0.055771,
+    0.059123,
+    0.05903,
+    0.058843,
+    0.055122,
+    0.053232,
+    0.053922,
+    0.054592,
+    0.057447,
+    0.059185,
+    0.058808,
+    0.058887,
+    0.057329,
+    0.05577,
+    0.055761,
+    0.056529,
+    0.055131,
+    0.056616,
+    0.05584,
+    0.053971
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.05733,
+     "active": 5895
+    },
+    {
+     "h": 499433,
+     "share": 0.05577,
+     "active": 6741
+    },
+    {
+     "h": 499434,
+     "share": 0.05576,
+     "active": 6771
+    },
+    {
+     "h": 499435,
+     "share": 0.05653,
+     "active": 6818
+    },
+    {
+     "h": 499436,
+     "share": 0.05513,
+     "active": 6630
+    },
+    {
+     "h": 499437,
+     "share": 0.05662,
+     "active": 6910
+    },
+    {
+     "h": 499438,
+     "share": 0.05584,
+     "active": 6252
+    },
+    {
+     "h": 499439,
+     "share": 0.05397,
+     "active": 6074
+    },
+    {
+     "h": 499440,
+     "share": 0.05279,
+     "active": 5451
+    },
+    {
+     "h": 499441,
+     "share": 0.04944,
+     "active": 4875
+    },
+    {
+     "h": 499442,
+     "share": 0.04983,
+     "active": 4925
+    },
+    {
+     "h": 499443,
+     "share": 0.05187,
+     "active": 4825
+    },
+    {
+     "h": 499444,
+     "share": 0.05577,
+     "active": 4586
+    },
+    {
+     "h": 499445,
+     "share": 0.05912,
+     "active": 4356
+    },
+    {
+     "h": 499446,
+     "share": 0.05903,
+     "active": 4042
+    },
+    {
+     "h": 499447,
+     "share": 0.05884,
+     "active": 3932
+    },
+    {
+     "h": 499448,
+     "share": 0.05512,
+     "active": 3712
+    },
+    {
+     "h": 499449,
+     "share": 0.05323,
+     "active": 3544
+    },
+    {
+     "h": 499450,
+     "share": 0.05392,
+     "active": 3708
+    },
+    {
+     "h": 499451,
+     "share": 0.05459,
+     "active": 4189
+    },
+    {
+     "h": 499452,
+     "share": 0.05745,
+     "active": 5099
+    },
+    {
+     "h": 499453,
+     "share": 0.05918,
+     "active": 5977
+    },
+    {
+     "h": 499454,
+     "share": 0.05881,
+     "active": 6546
+    },
+    {
+     "h": 499455,
+     "share": 0.05889,
+     "active": 6919
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "size": 35023,
+   "label": "Japanese-language: #aiart · #議員定数削減反対",
+   "posters": 16480,
+   "adult": false,
+   "main_lang": "Japanese",
+   "tags": [
+    {
+     "term": "aiart",
+     "accounts": 203,
+     "lift": 2.8
+    },
+    {
+     "term": "議員定数削減反対",
+     "accounts": 276,
+     "lift": 1.9
+    },
+    {
+     "term": "aiイラスト",
+     "accounts": 243,
+     "lift": 2.0
+    },
+    {
+     "term": "比例定数削減反対",
+     "accounts": 231,
+     "lift": 1.9
+    },
+    {
+     "term": "synthart",
+     "accounts": 24,
+     "lift": 105.8
+    },
+    {
+     "term": "青空ごはん部",
+     "accounts": 95,
+     "lift": 2.2
+    },
+    {
+     "term": "aiartcommunity",
+     "accounts": 24,
+     "lift": 21.2
+    },
+    {
+     "term": "qp",
+     "accounts": 14,
+     "lift": 62.6
+    }
+   ],
+   "words": [
+    {
+     "term": "おはようございます",
+     "accounts": 477,
+     "lift": 1.7
+    },
+    {
+     "term": "aiart",
+     "accounts": 205,
+     "lift": 2.8
+    },
+    {
+     "term": "議員定数削減反対",
+     "accounts": 282,
+     "lift": 1.9
+    },
+    {
+     "term": "ありがとうございます",
+     "accounts": 416,
+     "lift": 1.5
+    },
+    {
+     "term": "aiイラスト",
+     "accounts": 247,
+     "lift": 2.0
+    },
+    {
+     "term": "比例定数削減反対",
+     "accounts": 234,
+     "lift": 1.9
+    },
+    {
+     "term": "synthart",
+     "accounts": 24,
+     "lift": 105.8
+    },
+    {
+     "term": "christmas",
+     "accounts": 94,
+     "lift": 3.0
+    },
+    {
+     "term": "青空ごはん部",
+     "accounts": 98,
+     "lift": 2.2
+    },
+    {
+     "term": "aiartcommunity",
+     "accounts": 24,
+     "lift": 21.2
+    }
+   ],
+   "langs": [
+    {
+     "lang": "ja",
+     "share": 0.948
+    },
+    {
+     "lang": "en",
+     "share": 0.04
+    },
+    {
+     "lang": "zh",
+     "share": 0.003
+    }
+   ],
+   "insularity": 0.82,
+   "stability": 0.889,
+   "growth": null,
+   "peak_hour": 10,
+   "swing": 12.85,
+   "clock": [
+    0.033013,
+    0.033842,
+    0.036847,
+    0.061419,
+    0.051746,
+    0.049921,
+    0.054678,
+    0.065832,
+    0.074575,
+    0.086411,
+    0.090321,
+    0.090131,
+    0.077648,
+    0.062551,
+    0.04862,
+    0.034793,
+    0.016834,
+    0.011111,
+    0.007799,
+    0.007031,
+    0.010012,
+    0.01941,
+    0.030957,
+    0.037435
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.01683,
+     "active": 1731
+    },
+    {
+     "h": 499433,
+     "share": 0.01111,
+     "active": 1343
+    },
+    {
+     "h": 499434,
+     "share": 0.0078,
+     "active": 947
+    },
+    {
+     "h": 499435,
+     "share": 0.00703,
+     "active": 848
+    },
+    {
+     "h": 499436,
+     "share": 0.01001,
+     "active": 1204
+    },
+    {
+     "h": 499437,
+     "share": 0.01941,
+     "active": 2369
+    },
+    {
+     "h": 499438,
+     "share": 0.03096,
+     "active": 3466
+    },
+    {
+     "h": 499439,
+     "share": 0.03744,
+     "active": 4213
+    },
+    {
+     "h": 499440,
+     "share": 0.03301,
+     "active": 3409
+    },
+    {
+     "h": 499441,
+     "share": 0.03384,
+     "active": 3337
+    },
+    {
+     "h": 499442,
+     "share": 0.03685,
+     "active": 3642
+    },
+    {
+     "h": 499443,
+     "share": 0.06142,
+     "active": 5713
+    },
+    {
+     "h": 499444,
+     "share": 0.05175,
+     "active": 4255
+    },
+    {
+     "h": 499445,
+     "share": 0.04992,
+     "active": 3678
+    },
+    {
+     "h": 499446,
+     "share": 0.05468,
+     "active": 3744
+    },
+    {
+     "h": 499447,
+     "share": 0.06583,
+     "active": 4399
+    },
+    {
+     "h": 499448,
+     "share": 0.07457,
+     "active": 5022
+    },
+    {
+     "h": 499449,
+     "share": 0.08641,
+     "active": 5753
+    },
+    {
+     "h": 499450,
+     "share": 0.09032,
+     "active": 6211
+    },
+    {
+     "h": 499451,
+     "share": 0.09013,
+     "active": 6916
+    },
+    {
+     "h": 499452,
+     "share": 0.07765,
+     "active": 6892
+    },
+    {
+     "h": 499453,
+     "share": 0.06255,
+     "active": 6317
+    },
+    {
+     "h": 499454,
+     "share": 0.04862,
+     "active": 5412
+    },
+    {
+     "h": 499455,
+     "share": 0.03479,
+     "active": 4088
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "size": 24688,
+   "label": "Adult content",
+   "posters": 6119,
+   "adult": true,
+   "main_lang": "English",
+   "tags": [],
+   "words": [],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.781
+    },
+    {
+     "lang": "de",
+     "share": 0.057
+    },
+    {
+     "lang": "fr",
+     "share": 0.037
+    }
+   ],
+   "insularity": 0.723,
+   "stability": 0.955,
+   "growth": null,
+   "peak_hour": 6,
+   "swing": 1.3,
+   "clock": [
+    0.026641,
+    0.023802,
+    0.023644,
+    0.024587,
+    0.026779,
+    0.028951,
+    0.030698,
+    0.029945,
+    0.030382,
+    0.029455,
+    0.029608,
+    0.029179,
+    0.027749,
+    0.02728,
+    0.026008,
+    0.02646,
+    0.026715,
+    0.026789,
+    0.027357,
+    0.027012,
+    0.026568,
+    0.025981,
+    0.025393,
+    0.025946
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.02671,
+     "active": 2747
+    },
+    {
+     "h": 499433,
+     "share": 0.02679,
+     "active": 3238
+    },
+    {
+     "h": 499434,
+     "share": 0.02736,
+     "active": 3322
+    },
+    {
+     "h": 499435,
+     "share": 0.02701,
+     "active": 3258
+    },
+    {
+     "h": 499436,
+     "share": 0.02657,
+     "active": 3195
+    },
+    {
+     "h": 499437,
+     "share": 0.02598,
+     "active": 3171
+    },
+    {
+     "h": 499438,
+     "share": 0.02539,
+     "active": 2843
+    },
+    {
+     "h": 499439,
+     "share": 0.02595,
+     "active": 2920
+    },
+    {
+     "h": 499440,
+     "share": 0.02664,
+     "active": 2751
+    },
+    {
+     "h": 499441,
+     "share": 0.0238,
+     "active": 2347
+    },
+    {
+     "h": 499442,
+     "share": 0.02364,
+     "active": 2337
+    },
+    {
+     "h": 499443,
+     "share": 0.02459,
+     "active": 2287
+    },
+    {
+     "h": 499444,
+     "share": 0.02678,
+     "active": 2202
+    },
+    {
+     "h": 499445,
+     "share": 0.02895,
+     "active": 2133
+    },
+    {
+     "h": 499446,
+     "share": 0.0307,
+     "active": 2102
+    },
+    {
+     "h": 499447,
+     "share": 0.02995,
+     "active": 2001
+    },
+    {
+     "h": 499448,
+     "share": 0.03038,
+     "active": 2046
+    },
+    {
+     "h": 499449,
+     "share": 0.02945,
+     "active": 1961
+    },
+    {
+     "h": 499450,
+     "share": 0.02961,
+     "active": 2036
+    },
+    {
+     "h": 499451,
+     "share": 0.02918,
+     "active": 2239
+    },
+    {
+     "h": 499452,
+     "share": 0.02775,
+     "active": 2463
+    },
+    {
+     "h": 499453,
+     "share": 0.02728,
+     "active": 2755
+    },
+    {
+     "h": 499454,
+     "share": 0.02601,
+     "active": 2895
+    },
+    {
+     "h": 499455,
+     "share": 0.02646,
+     "active": 3109
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "size": 23651,
+   "label": "#photography · #booksky · christmas",
+   "posters": 9459,
+   "adult": false,
+   "main_lang": "English",
+   "tags": [
+    {
+     "term": "photography",
+     "accounts": 308,
+     "lift": 16.1
+    },
+    {
+     "term": "booksky",
+     "accounts": 195,
+     "lift": 14.0
+    },
+    {
+     "term": "musicchallenge",
+     "accounts": 130,
+     "lift": 15.6
+    },
+    {
+     "term": "musicsky",
+     "accounts": 107,
+     "lift": 11.9
+    },
+    {
+     "term": "writingcommunity",
+     "accounts": 84,
+     "lift": 15.1
+    },
+    {
+     "term": "nature",
+     "accounts": 85,
+     "lift": 13.9
+    },
+    {
+     "term": "birds",
+     "accounts": 86,
+     "lift": 13.2
+    },
+    {
+     "term": "birdoftheday",
+     "accounts": 77,
+     "lift": 16.2
+    }
+   ],
+   "words": [
+    {
+     "term": "photography",
+     "accounts": 327,
+     "lift": 14.0
+    },
+    {
+     "term": "christmas",
+     "accounts": 879,
+     "lift": 1.9
+    },
+    {
+     "term": "booksky",
+     "accounts": 195,
+     "lift": 13.9
+    },
+    {
+     "term": "thank",
+     "accounts": 595,
+     "lift": 2.2
+    },
+    {
+     "term": "thanks",
+     "accounts": 422,
+     "lift": 2.8
+    },
+    {
+     "term": "morning",
+     "accounts": 401,
+     "lift": 2.9
+    },
+    {
+     "term": "wordle",
+     "accounts": 194,
+     "lift": 6.9
+    },
+    {
+     "term": "musicchallenge",
+     "accounts": 130,
+     "lift": 15.6
+    },
+    {
+     "term": "lovely",
+     "accounts": 230,
+     "lift": 3.8
+    },
+    {
+     "term": "happy",
+     "accounts": 443,
+     "lift": 1.9
+    }
+   ],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.932
+    },
+    {
+     "lang": "de",
+     "share": 0.012
+    },
+    {
+     "lang": "ja",
+     "share": 0.009
+    }
+   ],
+   "insularity": 0.486,
+   "stability": 0.822,
+   "growth": null,
+   "peak_hour": 9,
+   "swing": 1.79,
+   "clock": [
+    0.025179,
+    0.023944,
+    0.022663,
+    0.021856,
+    0.020333,
+    0.021269,
+    0.024535,
+    0.029062,
+    0.033723,
+    0.036304,
+    0.035105,
+    0.034288,
+    0.03479,
+    0.034241,
+    0.032315,
+    0.032129,
+    0.03182,
+    0.032224,
+    0.031524,
+    0.031316,
+    0.031274,
+    0.030446,
+    0.028269,
+    0.026444
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.03182,
+     "active": 3272
+    },
+    {
+     "h": 499433,
+     "share": 0.03222,
+     "active": 3895
+    },
+    {
+     "h": 499434,
+     "share": 0.03152,
+     "active": 3828
+    },
+    {
+     "h": 499435,
+     "share": 0.03132,
+     "active": 3777
+    },
+    {
+     "h": 499436,
+     "share": 0.03127,
+     "active": 3761
+    },
+    {
+     "h": 499437,
+     "share": 0.03045,
+     "active": 3716
+    },
+    {
+     "h": 499438,
+     "share": 0.02827,
+     "active": 3165
+    },
+    {
+     "h": 499439,
+     "share": 0.02644,
+     "active": 2976
+    },
+    {
+     "h": 499440,
+     "share": 0.02518,
+     "active": 2600
+    },
+    {
+     "h": 499441,
+     "share": 0.02394,
+     "active": 2361
+    },
+    {
+     "h": 499442,
+     "share": 0.02266,
+     "active": 2240
+    },
+    {
+     "h": 499443,
+     "share": 0.02186,
+     "active": 2033
+    },
+    {
+     "h": 499444,
+     "share": 0.02033,
+     "active": 1672
+    },
+    {
+     "h": 499445,
+     "share": 0.02127,
+     "active": 1567
+    },
+    {
+     "h": 499446,
+     "share": 0.02453,
+     "active": 1680
+    },
+    {
+     "h": 499447,
+     "share": 0.02906,
+     "active": 1942
+    },
+    {
+     "h": 499448,
+     "share": 0.03372,
+     "active": 2271
+    },
+    {
+     "h": 499449,
+     "share": 0.0363,
+     "active": 2417
+    },
+    {
+     "h": 499450,
+     "share": 0.0351,
+     "active": 2414
+    },
+    {
+     "h": 499451,
+     "share": 0.03429,
+     "active": 2631
+    },
+    {
+     "h": 499452,
+     "share": 0.03479,
+     "active": 3088
+    },
+    {
+     "h": 499453,
+     "share": 0.03424,
+     "active": 3458
+    },
+    {
+     "h": 499454,
+     "share": 0.03231,
+     "active": 3597
+    },
+    {
+     "h": 499455,
+     "share": 0.03213,
+     "active": 3775
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "size": 18354,
+   "label": "German-language: #fotovorschlag · #pastpuzzle",
+   "posters": 6563,
+   "adult": false,
+   "main_lang": "German",
+   "tags": [
+    {
+     "term": "fotovorschlag",
+     "accounts": 54,
+     "lift": 34.8
+    },
+    {
+     "term": "pastpuzzle",
+     "accounts": 38,
+     "lift": 32.2
+    },
+    {
+     "term": "merz",
+     "accounts": 32,
+     "lift": 33.4
+    },
+    {
+     "term": "afd",
+     "accounts": 22,
+     "lift": 26.5
+    },
+    {
+     "term": "fckafd",
+     "accounts": 17,
+     "lift": 33.0
+    },
+    {
+     "term": "cdu",
+     "accounts": 13,
+     "lift": 33.2
+    },
+    {
+     "term": "weihnachten",
+     "accounts": 15,
+     "lift": 20.6
+    },
+    {
+     "term": "ki",
+     "accounts": 12,
+     "lift": 19.9
+    }
+   ],
+   "words": [],
+   "langs": [
+    {
+     "lang": "de",
+     "share": 0.912
+    },
+    {
+     "lang": "en",
+     "share": 0.082
+    }
+   ],
+   "insularity": 0.823,
+   "stability": 0.974,
+   "growth": null,
+   "peak_hour": 9,
+   "swing": 14.87,
+   "clock": [
+    0.00796,
+    0.005101,
+    0.003865,
+    0.004053,
+    0.008306,
+    0.019585,
+    0.036671,
+    0.05151,
+    0.05723,
+    0.057482,
+    0.0527,
+    0.048662,
+    0.041573,
+    0.035459,
+    0.032099,
+    0.03052,
+    0.029895,
+    0.029411,
+    0.030544,
+    0.031025,
+    0.029952,
+    0.027783,
+    0.02082,
+    0.013417
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.02989,
+     "active": 3074
+    },
+    {
+     "h": 499433,
+     "share": 0.02941,
+     "active": 3555
+    },
+    {
+     "h": 499434,
+     "share": 0.03054,
+     "active": 3709
+    },
+    {
+     "h": 499435,
+     "share": 0.03103,
+     "active": 3742
+    },
+    {
+     "h": 499436,
+     "share": 0.02995,
+     "active": 3602
+    },
+    {
+     "h": 499437,
+     "share": 0.02778,
+     "active": 3391
+    },
+    {
+     "h": 499438,
+     "share": 0.02082,
+     "active": 2331
+    },
+    {
+     "h": 499439,
+     "share": 0.01342,
+     "active": 1510
+    },
+    {
+     "h": 499440,
+     "share": 0.00796,
+     "active": 822
+    },
+    {
+     "h": 499441,
+     "share": 0.0051,
+     "active": 503
+    },
+    {
+     "h": 499442,
+     "share": 0.00386,
+     "active": 382
+    },
+    {
+     "h": 499443,
+     "share": 0.00405,
+     "active": 377
+    },
+    {
+     "h": 499444,
+     "share": 0.00831,
+     "active": 683
+    },
+    {
+     "h": 499445,
+     "share": 0.01959,
+     "active": 1443
+    },
+    {
+     "h": 499446,
+     "share": 0.03667,
+     "active": 2511
+    },
+    {
+     "h": 499447,
+     "share": 0.05151,
+     "active": 3442
+    },
+    {
+     "h": 499448,
+     "share": 0.05723,
+     "active": 3854
+    },
+    {
+     "h": 499449,
+     "share": 0.05748,
+     "active": 3827
+    },
+    {
+     "h": 499450,
+     "share": 0.0527,
+     "active": 3624
+    },
+    {
+     "h": 499451,
+     "share": 0.04866,
+     "active": 3734
+    },
+    {
+     "h": 499452,
+     "share": 0.04157,
+     "active": 3690
+    },
+    {
+     "h": 499453,
+     "share": 0.03546,
+     "active": 3581
+    },
+    {
+     "h": 499454,
+     "share": 0.0321,
+     "active": 3573
+    },
+    {
+     "h": 499455,
+     "share": 0.03052,
+     "active": 3586
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "size": 16668,
+   "label": "Spanish-language: amb · per",
+   "posters": 6327,
+   "adult": false,
+   "main_lang": "Spanish",
+   "tags": [],
+   "words": [
+    {
+     "term": "amb",
+     "accounts": 82,
+     "lift": 7.2
+    },
+    {
+     "term": "per",
+     "accounts": 110,
+     "lift": 3.9
+    },
+    {
+     "term": "però",
+     "accounts": 53,
+     "lift": 11.9
+    },
+    {
+     "term": "els",
+     "accounts": 74,
+     "lift": 5.3
+    },
+    {
+     "term": "més",
+     "accounts": 58,
+     "lift": 6.8
+    },
+    {
+     "term": "dels",
+     "accounts": 43,
+     "lift": 11.5
+    },
+    {
+     "term": "fer",
+     "accounts": 43,
+     "lift": 6.6
+    },
+    {
+     "term": "ara",
+     "accounts": 38,
+     "lift": 7.4
+    },
+    {
+     "term": "molt",
+     "accounts": 43,
+     "lift": 4.7
+    },
+    {
+     "term": "tot",
+     "accounts": 33,
+     "lift": 6.5
+    }
+   ],
+   "langs": [
+    {
+     "lang": "es",
+     "share": 0.838
+    },
+    {
+     "lang": "en",
+     "share": 0.071
+    },
+    {
+     "lang": "ca",
+     "share": 0.061
+    }
+   ],
+   "insularity": 0.855,
+   "stability": 0.952,
+   "growth": null,
+   "peak_hour": 10,
+   "swing": 8.63,
+   "clock": [
+    0.011001,
+    0.007099,
+    0.005605,
+    0.005375,
+    0.005679,
+    0.011035,
+    0.023264,
+    0.035198,
+    0.045855,
+    0.046202,
+    0.04636,
+    0.039983,
+    0.036593,
+    0.033212,
+    0.031335,
+    0.027346,
+    0.025168,
+    0.024505,
+    0.024755,
+    0.026523,
+    0.027782,
+    0.026817,
+    0.023079,
+    0.017931
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.02517,
+     "active": 2588
+    },
+    {
+     "h": 499433,
+     "share": 0.02451,
+     "active": 2962
+    },
+    {
+     "h": 499434,
+     "share": 0.02476,
+     "active": 3006
+    },
+    {
+     "h": 499435,
+     "share": 0.02652,
+     "active": 3199
+    },
+    {
+     "h": 499436,
+     "share": 0.02778,
+     "active": 3341
+    },
+    {
+     "h": 499437,
+     "share": 0.02682,
+     "active": 3273
+    },
+    {
+     "h": 499438,
+     "share": 0.02308,
+     "active": 2584
+    },
+    {
+     "h": 499439,
+     "share": 0.01793,
+     "active": 2018
+    },
+    {
+     "h": 499440,
+     "share": 0.011,
+     "active": 1136
+    },
+    {
+     "h": 499441,
+     "share": 0.0071,
+     "active": 700
+    },
+    {
+     "h": 499442,
+     "share": 0.00561,
+     "active": 554
+    },
+    {
+     "h": 499443,
+     "share": 0.00538,
+     "active": 500
+    },
+    {
+     "h": 499444,
+     "share": 0.00568,
+     "active": 467
+    },
+    {
+     "h": 499445,
+     "share": 0.01103,
+     "active": 813
+    },
+    {
+     "h": 499446,
+     "share": 0.02326,
+     "active": 1593
+    },
+    {
+     "h": 499447,
+     "share": 0.0352,
+     "active": 2352
+    },
+    {
+     "h": 499448,
+     "share": 0.04586,
+     "active": 3088
+    },
+    {
+     "h": 499449,
+     "share": 0.0462,
+     "active": 3076
+    },
+    {
+     "h": 499450,
+     "share": 0.04636,
+     "active": 3188
+    },
+    {
+     "h": 499451,
+     "share": 0.03998,
+     "active": 3068
+    },
+    {
+     "h": 499452,
+     "share": 0.03659,
+     "active": 3248
+    },
+    {
+     "h": 499453,
+     "share": 0.03321,
+     "active": 3354
+    },
+    {
+     "h": 499454,
+     "share": 0.03134,
+     "active": 3488
+    },
+    {
+     "h": 499455,
+     "share": 0.02735,
+     "active": 3213
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "size": 12783,
+   "label": "Portuguese-language: #quemamacuida · #brart",
+   "posters": 5184,
+   "adult": false,
+   "main_lang": "Portuguese",
+   "tags": [
+    {
+     "term": "quemamacuida",
+     "accounts": 20,
+     "lift": 41.3
+    },
+    {
+     "term": "brart",
+     "accounts": 12,
+     "lift": 29.9
+    },
+    {
+     "term": "penterça",
+     "accounts": 10,
+     "lift": 43.2
+    }
+   ],
+   "words": [],
+   "langs": [
+    {
+     "lang": "pt",
+     "share": 0.861
+    },
+    {
+     "lang": "en",
+     "share": 0.124
+    },
+    {
+     "lang": "ja",
+     "share": 0.004
+    }
+   ],
+   "insularity": 0.773,
+   "stability": 0.975,
+   "growth": null,
+   "peak_hour": 12,
+   "swing": 5.11,
+   "clock": [
+    0.023978,
+    0.02442,
+    0.021945,
+    0.016438,
+    0.011529,
+    0.007546,
+    0.006031,
+    0.005372,
+    0.0079,
+    0.013743,
+    0.020344,
+    0.026312,
+    0.027434,
+    0.024924,
+    0.023214,
+    0.023107,
+    0.022231,
+    0.022015,
+    0.021535,
+    0.021814,
+    0.021745,
+    0.021171,
+    0.02115,
+    0.022072
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.02223,
+     "active": 2286
+    },
+    {
+     "h": 499433,
+     "share": 0.02202,
+     "active": 2661
+    },
+    {
+     "h": 499434,
+     "share": 0.02154,
+     "active": 2615
+    },
+    {
+     "h": 499435,
+     "share": 0.02181,
+     "active": 2631
+    },
+    {
+     "h": 499436,
+     "share": 0.02174,
+     "active": 2615
+    },
+    {
+     "h": 499437,
+     "share": 0.02117,
+     "active": 2584
+    },
+    {
+     "h": 499438,
+     "share": 0.02115,
+     "active": 2368
+    },
+    {
+     "h": 499439,
+     "share": 0.02207,
+     "active": 2484
+    },
+    {
+     "h": 499440,
+     "share": 0.02398,
+     "active": 2476
+    },
+    {
+     "h": 499441,
+     "share": 0.02442,
+     "active": 2408
+    },
+    {
+     "h": 499442,
+     "share": 0.02194,
+     "active": 2169
+    },
+    {
+     "h": 499443,
+     "share": 0.01644,
+     "active": 1529
+    },
+    {
+     "h": 499444,
+     "share": 0.01153,
+     "active": 948
+    },
+    {
+     "h": 499445,
+     "share": 0.00755,
+     "active": 556
+    },
+    {
+     "h": 499446,
+     "share": 0.00603,
+     "active": 413
+    },
+    {
+     "h": 499447,
+     "share": 0.00537,
+     "active": 359
+    },
+    {
+     "h": 499448,
+     "share": 0.0079,
+     "active": 532
+    },
+    {
+     "h": 499449,
+     "share": 0.01374,
+     "active": 915
+    },
+    {
+     "h": 499450,
+     "share": 0.02034,
+     "active": 1399
+    },
+    {
+     "h": 499451,
+     "share": 0.02631,
+     "active": 2019
+    },
+    {
+     "h": 499452,
+     "share": 0.02743,
+     "active": 2435
+    },
+    {
+     "h": 499453,
+     "share": 0.02492,
+     "active": 2517
+    },
+    {
+     "h": 499454,
+     "share": 0.02321,
+     "active": 2584
+    },
+    {
+     "h": 499455,
+     "share": 0.02311,
+     "active": 2715
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "size": 10123,
+   "label": "French-language: été · gens",
+   "posters": 3469,
+   "adult": false,
+   "main_lang": "French",
+   "tags": [],
+   "words": [
+    {
+     "term": "été",
+     "accounts": 164,
+     "lift": 1.5
+    },
+    {
+     "term": "gens",
+     "accounts": 134,
+     "lift": 1.6
+    },
+    {
+     "term": "contre",
+     "accounts": 142,
+     "lift": 1.6
+    },
+    {
+     "term": "mort",
+     "accounts": 91,
+     "lift": 1.7
+    },
+    {
+     "term": "était",
+     "accounts": 112,
+     "lift": 1.5
+    },
+    {
+     "term": "droite",
+     "accounts": 116,
+     "lift": 1.5
+    },
+    {
+     "term": "surtout",
+     "accounts": 94,
+     "lift": 1.5
+    },
+    {
+     "term": "avait",
+     "accounts": 99,
+     "lift": 1.5
+    },
+    {
+     "term": "vrai",
+     "accounts": 90,
+     "lift": 1.5
+    },
+    {
+     "term": "ben",
+     "accounts": 66,
+     "lift": 1.7
+    }
+   ],
+   "langs": [
+    {
+     "lang": "fr",
+     "share": 0.892
+    },
+    {
+     "lang": "en",
+     "share": 0.094
+    }
+   ],
+   "insularity": 0.767,
+   "stability": 0.963,
+   "growth": null,
+   "peak_hour": 9,
+   "swing": 9.0,
+   "clock": [
+    0.004891,
+    0.00357,
+    0.003167,
+    0.00329,
+    0.003417,
+    0.006447,
+    0.014137,
+    0.023121,
+    0.027561,
+    0.028508,
+    0.02571,
+    0.023093,
+    0.02055,
+    0.01717,
+    0.015048,
+    0.01469,
+    0.015093,
+    0.015603,
+    0.015672,
+    0.014999,
+    0.014452,
+    0.014355,
+    0.011861,
+    0.007926
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.01509,
+     "active": 1552
+    },
+    {
+     "h": 499433,
+     "share": 0.0156,
+     "active": 1886
+    },
+    {
+     "h": 499434,
+     "share": 0.01567,
+     "active": 1903
+    },
+    {
+     "h": 499435,
+     "share": 0.015,
+     "active": 1809
+    },
+    {
+     "h": 499436,
+     "share": 0.01445,
+     "active": 1738
+    },
+    {
+     "h": 499437,
+     "share": 0.01435,
+     "active": 1752
+    },
+    {
+     "h": 499438,
+     "share": 0.01186,
+     "active": 1328
+    },
+    {
+     "h": 499439,
+     "share": 0.00793,
+     "active": 892
+    },
+    {
+     "h": 499440,
+     "share": 0.00489,
+     "active": 505
+    },
+    {
+     "h": 499441,
+     "share": 0.00357,
+     "active": 352
+    },
+    {
+     "h": 499442,
+     "share": 0.00317,
+     "active": 313
+    },
+    {
+     "h": 499443,
+     "share": 0.00329,
+     "active": 306
+    },
+    {
+     "h": 499444,
+     "share": 0.00342,
+     "active": 281
+    },
+    {
+     "h": 499445,
+     "share": 0.00645,
+     "active": 475
+    },
+    {
+     "h": 499446,
+     "share": 0.01414,
+     "active": 968
+    },
+    {
+     "h": 499447,
+     "share": 0.02312,
+     "active": 1545
+    },
+    {
+     "h": 499448,
+     "share": 0.02756,
+     "active": 1856
+    },
+    {
+     "h": 499449,
+     "share": 0.02851,
+     "active": 1898
+    },
+    {
+     "h": 499450,
+     "share": 0.02571,
+     "active": 1768
+    },
+    {
+     "h": 499451,
+     "share": 0.02309,
+     "active": 1772
+    },
+    {
+     "h": 499452,
+     "share": 0.02055,
+     "active": 1824
+    },
+    {
+     "h": 499453,
+     "share": 0.01717,
+     "active": 1734
+    },
+    {
+     "h": 499454,
+     "share": 0.01505,
+     "active": 1675
+    },
+    {
+     "h": 499455,
+     "share": 0.01469,
+     "active": 1726
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "size": 9705,
+   "label": "#virtualphotography · #vpsupport · love",
+   "posters": 3657,
+   "adult": false,
+   "main_lang": "English",
+   "tags": [
+    {
+     "term": "virtualphotography",
+     "accounts": 23,
+     "lift": 31.4
+    },
+    {
+     "term": "vpsupport",
+     "accounts": 15,
+     "lift": 51.3
+    }
+   ],
+   "words": [
+    {
+     "term": "love",
+     "accounts": 340,
+     "lift": 2.0
+    },
+    {
+     "term": "thank",
+     "accounts": 230,
+     "lift": 2.2
+    },
+    {
+     "term": "hope",
+     "accounts": 192,
+     "lift": 2.3
+    },
+    {
+     "term": "omg",
+     "accounts": 93,
+     "lift": 4.6
+    },
+    {
+     "term": "fic",
+     "accounts": 44,
+     "lift": 15.7
+    },
+    {
+     "term": "happy",
+     "accounts": 173,
+     "lift": 1.9
+    },
+    {
+     "term": "feel",
+     "accounts": 166,
+     "lift": 1.9
+    },
+    {
+     "term": "virtualphotography",
+     "accounts": 23,
+     "lift": 31.4
+    },
+    {
+     "term": "jimin",
+     "accounts": 21,
+     "lift": 42.7
+    },
+    {
+     "term": "sorry",
+     "accounts": 97,
+     "lift": 2.1
+    }
+   ],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.835
+    },
+    {
+     "lang": "ja",
+     "share": 0.083
+    },
+    {
+     "lang": "de",
+     "share": 0.018
+    }
+   ],
+   "insularity": 0.578,
+   "stability": 0.471,
+   "growth": null,
+   "peak_hour": 16,
+   "swing": 1.31,
+   "clock": [
+    0.012996,
+    0.013366,
+    0.01293,
+    0.012912,
+    0.013012,
+    0.012365,
+    0.011712,
+    0.010506,
+    0.010291,
+    0.01092,
+    0.010267,
+    0.010752,
+    0.01121,
+    0.012477,
+    0.012451,
+    0.013269,
+    0.01342,
+    0.013229,
+    0.013176,
+    0.012868,
+    0.013263,
+    0.013232,
+    0.01296,
+    0.013106
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.01342,
+     "active": 1380
+    },
+    {
+     "h": 499433,
+     "share": 0.01323,
+     "active": 1599
+    },
+    {
+     "h": 499434,
+     "share": 0.01318,
+     "active": 1600
+    },
+    {
+     "h": 499435,
+     "share": 0.01287,
+     "active": 1552
+    },
+    {
+     "h": 499436,
+     "share": 0.01326,
+     "active": 1595
+    },
+    {
+     "h": 499437,
+     "share": 0.01323,
+     "active": 1615
+    },
+    {
+     "h": 499438,
+     "share": 0.01296,
+     "active": 1451
+    },
+    {
+     "h": 499439,
+     "share": 0.01311,
+     "active": 1475
+    },
+    {
+     "h": 499440,
+     "share": 0.013,
+     "active": 1342
+    },
+    {
+     "h": 499441,
+     "share": 0.01337,
+     "active": 1318
+    },
+    {
+     "h": 499442,
+     "share": 0.01293,
+     "active": 1278
+    },
+    {
+     "h": 499443,
+     "share": 0.01291,
+     "active": 1201
+    },
+    {
+     "h": 499444,
+     "share": 0.01301,
+     "active": 1070
+    },
+    {
+     "h": 499445,
+     "share": 0.01236,
+     "active": 911
+    },
+    {
+     "h": 499446,
+     "share": 0.01171,
+     "active": 802
+    },
+    {
+     "h": 499447,
+     "share": 0.01051,
+     "active": 702
+    },
+    {
+     "h": 499448,
+     "share": 0.01029,
+     "active": 693
+    },
+    {
+     "h": 499449,
+     "share": 0.01092,
+     "active": 727
+    },
+    {
+     "h": 499450,
+     "share": 0.01027,
+     "active": 706
+    },
+    {
+     "h": 499451,
+     "share": 0.01075,
+     "active": 825
+    },
+    {
+     "h": 499452,
+     "share": 0.01121,
+     "active": 995
+    },
+    {
+     "h": 499453,
+     "share": 0.01248,
+     "active": 1260
+    },
+    {
+     "h": 499454,
+     "share": 0.01245,
+     "active": 1386
+    },
+    {
+     "h": 499455,
+     "share": 0.01327,
+     "active": 1559
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "size": 9241,
+   "label": "Adult content (Korean)",
+   "posters": 1705,
+   "adult": true,
+   "main_lang": "Korean",
+   "tags": [],
+   "words": [],
+   "langs": [
+    {
+     "lang": "ko",
+     "share": 0.717
+    },
+    {
+     "lang": "ja",
+     "share": 0.255
+    },
+    {
+     "lang": "en",
+     "share": 0.02
+    }
+   ],
+   "insularity": 0.853,
+   "stability": 0.853,
+   "growth": null,
+   "peak_hour": 10,
+   "swing": 6.81,
+   "clock": [
+    0.00737,
+    0.008529,
+    0.008478,
+    0.010804,
+    0.011711,
+    0.012677,
+    0.013669,
+    0.015235,
+    0.015444,
+    0.016312,
+    0.01716,
+    0.01659,
+    0.014489,
+    0.013249,
+    0.012002,
+    0.009907,
+    0.006175,
+    0.004468,
+    0.003146,
+    0.00252,
+    0.002935,
+    0.004809,
+    0.00619,
+    0.00726
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.00618,
+     "active": 635
+    },
+    {
+     "h": 499433,
+     "share": 0.00447,
+     "active": 540
+    },
+    {
+     "h": 499434,
+     "share": 0.00315,
+     "active": 382
+    },
+    {
+     "h": 499435,
+     "share": 0.00252,
+     "active": 304
+    },
+    {
+     "h": 499436,
+     "share": 0.00294,
+     "active": 353
+    },
+    {
+     "h": 499437,
+     "share": 0.00481,
+     "active": 587
+    },
+    {
+     "h": 499438,
+     "share": 0.00619,
+     "active": 693
+    },
+    {
+     "h": 499439,
+     "share": 0.00726,
+     "active": 817
+    },
+    {
+     "h": 499440,
+     "share": 0.00737,
+     "active": 761
+    },
+    {
+     "h": 499441,
+     "share": 0.00853,
+     "active": 841
+    },
+    {
+     "h": 499442,
+     "share": 0.00848,
+     "active": 838
+    },
+    {
+     "h": 499443,
+     "share": 0.0108,
+     "active": 1005
+    },
+    {
+     "h": 499444,
+     "share": 0.01171,
+     "active": 963
+    },
+    {
+     "h": 499445,
+     "share": 0.01268,
+     "active": 934
+    },
+    {
+     "h": 499446,
+     "share": 0.01367,
+     "active": 936
+    },
+    {
+     "h": 499447,
+     "share": 0.01523,
+     "active": 1018
+    },
+    {
+     "h": 499448,
+     "share": 0.01544,
+     "active": 1040
+    },
+    {
+     "h": 499449,
+     "share": 0.01631,
+     "active": 1086
+    },
+    {
+     "h": 499450,
+     "share": 0.01716,
+     "active": 1180
+    },
+    {
+     "h": 499451,
+     "share": 0.01659,
+     "active": 1273
+    },
+    {
+     "h": 499452,
+     "share": 0.01449,
+     "active": 1286
+    },
+    {
+     "h": 499453,
+     "share": 0.01325,
+     "active": 1338
+    },
+    {
+     "h": 499454,
+     "share": 0.012,
+     "active": 1336
+    },
+    {
+     "h": 499455,
+     "share": 0.00991,
+     "active": 1164
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "size": 5592,
+   "label": "#gamedev · #indiedev · steam",
+   "posters": 2364,
+   "adult": false,
+   "main_lang": "English",
+   "tags": [
+    {
+     "term": "gamedev",
+     "accounts": 276,
+     "lift": 85.9
+    },
+    {
+     "term": "indiedev",
+     "accounts": 244,
+     "lift": 90.2
+    },
+    {
+     "term": "indiegame",
+     "accounts": 193,
+     "lift": 93.9
+    },
+    {
+     "term": "gaming",
+     "accounts": 89,
+     "lift": 38.1
+    },
+    {
+     "term": "pixelart",
+     "accounts": 73,
+     "lift": 58.7
+    },
+    {
+     "term": "indiegames",
+     "accounts": 62,
+     "lift": 69.1
+    },
+    {
+     "term": "ai",
+     "accounts": 79,
+     "lift": 19.9
+    },
+    {
+     "term": "twitch",
+     "accounts": 53,
+     "lift": 26.0
+    }
+   ],
+   "words": [
+    {
+     "term": "gamedev",
+     "accounts": 276,
+     "lift": 81.9
+    },
+    {
+     "term": "indiedev",
+     "accounts": 244,
+     "lift": 90.2
+    },
+    {
+     "term": "indiegame",
+     "accounts": 193,
+     "lift": 93.9
+    },
+    {
+     "term": "steam",
+     "accounts": 132,
+     "lift": 24.5
+    },
+    {
+     "term": "game",
+     "accounts": 254,
+     "lift": 5.0
+    },
+    {
+     "term": "free",
+     "accounts": 230,
+     "lift": 5.7
+    },
+    {
+     "term": "gaming",
+     "accounts": 108,
+     "lift": 20.3
+    },
+    {
+     "term": "pixelart",
+     "accounts": 74,
+     "lift": 58.2
+    },
+    {
+     "term": "indiegames",
+     "accounts": 62,
+     "lift": 69.1
+    },
+    {
+     "term": "demo",
+     "accounts": 78,
+     "lift": 26.0
+    }
+   ],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.867
+    },
+    {
+     "lang": "ja",
+     "share": 0.032
+    },
+    {
+     "lang": "de",
+     "share": 0.024
+    }
+   ],
+   "insularity": 0.519,
+   "stability": 0.723,
+   "growth": null,
+   "peak_hour": 10,
+   "swing": 1.87,
+   "clock": [
+    0.003225,
+    0.002921,
+    0.002327,
+    0.002784,
+    0.002688,
+    0.002877,
+    0.003213,
+    0.003846,
+    0.004113,
+    0.004281,
+    0.004363,
+    0.004196,
+    0.003966,
+    0.003525,
+    0.003854,
+    0.003532,
+    0.003277,
+    0.003375,
+    0.003459,
+    0.003192,
+    0.003093,
+    0.002761,
+    0.002608,
+    0.002826
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.00328,
+     "active": 337
+    },
+    {
+     "h": 499433,
+     "share": 0.00338,
+     "active": 408
+    },
+    {
+     "h": 499434,
+     "share": 0.00346,
+     "active": 420
+    },
+    {
+     "h": 499435,
+     "share": 0.00319,
+     "active": 385
+    },
+    {
+     "h": 499436,
+     "share": 0.00309,
+     "active": 372
+    },
+    {
+     "h": 499437,
+     "share": 0.00276,
+     "active": 337
+    },
+    {
+     "h": 499438,
+     "share": 0.00261,
+     "active": 292
+    },
+    {
+     "h": 499439,
+     "share": 0.00283,
+     "active": 318
+    },
+    {
+     "h": 499440,
+     "share": 0.00322,
+     "active": 333
+    },
+    {
+     "h": 499441,
+     "share": 0.00292,
+     "active": 288
+    },
+    {
+     "h": 499442,
+     "share": 0.00233,
+     "active": 230
+    },
+    {
+     "h": 499443,
+     "share": 0.00278,
+     "active": 259
+    },
+    {
+     "h": 499444,
+     "share": 0.00269,
+     "active": 221
+    },
+    {
+     "h": 499445,
+     "share": 0.00288,
+     "active": 212
+    },
+    {
+     "h": 499446,
+     "share": 0.00321,
+     "active": 220
+    },
+    {
+     "h": 499447,
+     "share": 0.00385,
+     "active": 257
+    },
+    {
+     "h": 499448,
+     "share": 0.00411,
+     "active": 277
+    },
+    {
+     "h": 499449,
+     "share": 0.00428,
+     "active": 285
+    },
+    {
+     "h": 499450,
+     "share": 0.00436,
+     "active": 300
+    },
+    {
+     "h": 499451,
+     "share": 0.0042,
+     "active": 322
+    },
+    {
+     "h": 499452,
+     "share": 0.00397,
+     "active": 352
+    },
+    {
+     "h": 499453,
+     "share": 0.00353,
+     "active": 356
+    },
+    {
+     "h": 499454,
+     "share": 0.00385,
+     "active": 429
+    },
+    {
+     "h": 499455,
+     "share": 0.00353,
+     "active": 415
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "size": 5180,
+   "label": "Dutch-language: #december_kiek · #wijsheid",
+   "posters": 2126,
+   "adult": false,
+   "main_lang": "Dutch",
+   "tags": [
+    {
+     "term": "december_kiek",
+     "accounts": 28,
+     "lift": 121.0
+    },
+    {
+     "term": "wijsheid",
+     "accounts": 24,
+     "lift": 120.3
+    },
+    {
+     "term": "dag23",
+     "accounts": 13,
+     "lift": 116.6
+    }
+   ],
+   "words": [],
+   "langs": [
+    {
+     "lang": "nl",
+     "share": 0.834
+    },
+    {
+     "lang": "en",
+     "share": 0.155
+    }
+   ],
+   "insularity": 0.754,
+   "stability": 0.867,
+   "growth": null,
+   "peak_hour": 9,
+   "swing": 23.97,
+   "clock": [
+    0.001801,
+    0.000913,
+    0.000648,
+    0.000828,
+    0.001447,
+    0.003393,
+    0.008354,
+    0.013334,
+    0.015265,
+    0.015531,
+    0.014237,
+    0.01311,
+    0.011649,
+    0.009516,
+    0.007888,
+    0.007558,
+    0.008558,
+    0.008555,
+    0.008861,
+    0.008324,
+    0.008382,
+    0.008759,
+    0.006681,
+    0.003954
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.00856,
+     "active": 880
+    },
+    {
+     "h": 499433,
+     "share": 0.00855,
+     "active": 1034
+    },
+    {
+     "h": 499434,
+     "share": 0.00886,
+     "active": 1076
+    },
+    {
+     "h": 499435,
+     "share": 0.00832,
+     "active": 1004
+    },
+    {
+     "h": 499436,
+     "share": 0.00838,
+     "active": 1008
+    },
+    {
+     "h": 499437,
+     "share": 0.00876,
+     "active": 1069
+    },
+    {
+     "h": 499438,
+     "share": 0.00668,
+     "active": 748
+    },
+    {
+     "h": 499439,
+     "share": 0.00395,
+     "active": 445
+    },
+    {
+     "h": 499440,
+     "share": 0.0018,
+     "active": 186
+    },
+    {
+     "h": 499441,
+     "share": 0.00091,
+     "active": 90
+    },
+    {
+     "h": 499442,
+     "share": 0.00065,
+     "active": 64
+    },
+    {
+     "h": 499443,
+     "share": 0.00083,
+     "active": 77
+    },
+    {
+     "h": 499444,
+     "share": 0.00145,
+     "active": 119
+    },
+    {
+     "h": 499445,
+     "share": 0.00339,
+     "active": 250
+    },
+    {
+     "h": 499446,
+     "share": 0.00835,
+     "active": 572
+    },
+    {
+     "h": 499447,
+     "share": 0.01333,
+     "active": 891
+    },
+    {
+     "h": 499448,
+     "share": 0.01527,
+     "active": 1028
+    },
+    {
+     "h": 499449,
+     "share": 0.01553,
+     "active": 1034
+    },
+    {
+     "h": 499450,
+     "share": 0.01424,
+     "active": 979
+    },
+    {
+     "h": 499451,
+     "share": 0.01311,
+     "active": 1006
+    },
+    {
+     "h": 499452,
+     "share": 0.01165,
+     "active": 1034
+    },
+    {
+     "h": 499453,
+     "share": 0.00952,
+     "active": 961
+    },
+    {
+     "h": 499454,
+     "share": 0.00789,
+     "active": 878
+    },
+    {
+     "h": 499455,
+     "share": 0.00756,
+     "active": 888
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "size": 5097,
+   "label": "Adult content",
+   "posters": 945,
+   "adult": true,
+   "main_lang": "English",
+   "tags": [],
+   "words": [],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.956
+    },
+    {
+     "lang": "es",
+     "share": 0.011
+    }
+   ],
+   "insularity": 0.611,
+   "stability": 0.835,
+   "growth": null,
+   "peak_hour": 4,
+   "swing": 1.89,
+   "clock": [
+    0.007496,
+    0.00717,
+    0.007305,
+    0.007515,
+    0.008294,
+    0.007913,
+    0.007565,
+    0.006719,
+    0.006014,
+    0.004491,
+    0.004392,
+    0.004509,
+    0.00463,
+    0.004634,
+    0.004672,
+    0.005319,
+    0.005835,
+    0.006155,
+    0.005863,
+    0.00689,
+    0.006711,
+    0.006727,
+    0.006368,
+    0.006735
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.00583,
+     "active": 600
+    },
+    {
+     "h": 499433,
+     "share": 0.00616,
+     "active": 744
+    },
+    {
+     "h": 499434,
+     "share": 0.00586,
+     "active": 712
+    },
+    {
+     "h": 499435,
+     "share": 0.00689,
+     "active": 831
+    },
+    {
+     "h": 499436,
+     "share": 0.00671,
+     "active": 807
+    },
+    {
+     "h": 499437,
+     "share": 0.00673,
+     "active": 821
+    },
+    {
+     "h": 499438,
+     "share": 0.00637,
+     "active": 713
+    },
+    {
+     "h": 499439,
+     "share": 0.00674,
+     "active": 758
+    },
+    {
+     "h": 499440,
+     "share": 0.0075,
+     "active": 774
+    },
+    {
+     "h": 499441,
+     "share": 0.00717,
+     "active": 707
+    },
+    {
+     "h": 499442,
+     "share": 0.0073,
+     "active": 722
+    },
+    {
+     "h": 499443,
+     "share": 0.00751,
+     "active": 699
+    },
+    {
+     "h": 499444,
+     "share": 0.00829,
+     "active": 682
+    },
+    {
+     "h": 499445,
+     "share": 0.00791,
+     "active": 583
+    },
+    {
+     "h": 499446,
+     "share": 0.00756,
+     "active": 518
+    },
+    {
+     "h": 499447,
+     "share": 0.00672,
+     "active": 449
+    },
+    {
+     "h": 499448,
+     "share": 0.00601,
+     "active": 405
+    },
+    {
+     "h": 499449,
+     "share": 0.00449,
+     "active": 299
+    },
+    {
+     "h": 499450,
+     "share": 0.00439,
+     "active": 302
+    },
+    {
+     "h": 499451,
+     "share": 0.00451,
+     "active": 346
+    },
+    {
+     "h": 499452,
+     "share": 0.00463,
+     "active": 411
+    },
+    {
+     "h": 499453,
+     "share": 0.00463,
+     "active": 468
+    },
+    {
+     "h": 499454,
+     "share": 0.00467,
+     "active": 520
+    },
+    {
+     "h": 499455,
+     "share": 0.00532,
+     "active": 625
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "size": 4726,
+   "label": "#hazbinhotel · #helluvaboss · wpnz",
+   "posters": 919,
+   "adult": false,
+   "main_lang": "English",
+   "tags": [
+    {
+     "term": "hazbinhotel",
+     "accounts": 30,
+     "lift": 221.3
+    },
+    {
+     "term": "helluvaboss",
+     "accounts": 14,
+     "lift": 156.2
+    },
+    {
+     "term": "gunshow",
+     "accounts": 13,
+     "lift": 192.0
+    },
+    {
+     "term": "mrpuzzles",
+     "accounts": 13,
+     "lift": 154.8
+    },
+    {
+     "term": "radioapple",
+     "accounts": 11,
+     "lift": 272.5
+    },
+    {
+     "term": "alastor",
+     "accounts": 11,
+     "lift": 272.5
+    },
+    {
+     "term": "cav",
+     "accounts": 12,
+     "lift": 153.2
+    }
+   ],
+   "words": [
+    {
+     "term": "alastor",
+     "accounts": 36,
+     "lift": 199.6
+    },
+    {
+     "term": "hazbinhotel",
+     "accounts": 30,
+     "lift": 221.3
+    },
+    {
+     "term": "wpnz",
+     "accounts": 22,
+     "lift": 150.9
+    },
+    {
+     "term": "gunshow",
+     "accounts": 18,
+     "lift": 187.9
+    },
+    {
+     "term": "puzzles",
+     "accounts": 24,
+     "lift": 47.1
+    },
+    {
+     "term": "stolas",
+     "accounts": 17,
+     "lift": 188.5
+    },
+    {
+     "term": "blitz",
+     "accounts": 19,
+     "lift": 103.5
+    },
+    {
+     "term": "cav",
+     "accounts": 18,
+     "lift": 128.9
+    },
+    {
+     "term": "vox",
+     "accounts": 19,
+     "lift": 83.5
+    },
+    {
+     "term": "helluvaboss",
+     "accounts": 14,
+     "lift": 156.2
+    }
+   ],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.801
+    },
+    {
+     "lang": "ja",
+     "share": 0.065
+    },
+    {
+     "lang": "es",
+     "share": 0.037
+    }
+   ],
+   "insularity": 0.683,
+   "stability": 0.853,
+   "growth": null,
+   "peak_hour": 4,
+   "swing": 1.77,
+   "clock": [
+    0.005627,
+    0.006318,
+    0.005919,
+    0.006504,
+    0.007358,
+    0.007099,
+    0.006367,
+    0.006315,
+    0.005479,
+    0.004867,
+    0.004581,
+    0.004157,
+    0.00427,
+    0.004575,
+    0.004429,
+    0.00526,
+    0.005008,
+    0.005229,
+    0.005443,
+    0.00514,
+    0.005397,
+    0.005211,
+    0.005234,
+    0.00598
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.00501,
+     "active": 515
+    },
+    {
+     "h": 499433,
+     "share": 0.00523,
+     "active": 632
+    },
+    {
+     "h": 499434,
+     "share": 0.00544,
+     "active": 661
+    },
+    {
+     "h": 499435,
+     "share": 0.00514,
+     "active": 620
+    },
+    {
+     "h": 499436,
+     "share": 0.0054,
+     "active": 649
+    },
+    {
+     "h": 499437,
+     "share": 0.00521,
+     "active": 636
+    },
+    {
+     "h": 499438,
+     "share": 0.00523,
+     "active": 586
+    },
+    {
+     "h": 499439,
+     "share": 0.00598,
+     "active": 673
+    },
+    {
+     "h": 499440,
+     "share": 0.00563,
+     "active": 581
+    },
+    {
+     "h": 499441,
+     "share": 0.00632,
+     "active": 623
+    },
+    {
+     "h": 499442,
+     "share": 0.00592,
+     "active": 585
+    },
+    {
+     "h": 499443,
+     "share": 0.0065,
+     "active": 605
+    },
+    {
+     "h": 499444,
+     "share": 0.00736,
+     "active": 605
+    },
+    {
+     "h": 499445,
+     "share": 0.0071,
+     "active": 523
+    },
+    {
+     "h": 499446,
+     "share": 0.00637,
+     "active": 436
+    },
+    {
+     "h": 499447,
+     "share": 0.00632,
+     "active": 422
+    },
+    {
+     "h": 499448,
+     "share": 0.00548,
+     "active": 369
+    },
+    {
+     "h": 499449,
+     "share": 0.00487,
+     "active": 324
+    },
+    {
+     "h": 499450,
+     "share": 0.00458,
+     "active": 315
+    },
+    {
+     "h": 499451,
+     "share": 0.00416,
+     "active": 319
+    },
+    {
+     "h": 499452,
+     "share": 0.00427,
+     "active": 379
+    },
+    {
+     "h": 499453,
+     "share": 0.00457,
+     "active": 462
+    },
+    {
+     "h": 499454,
+     "share": 0.00443,
+     "active": 493
+    },
+    {
+     "h": 499455,
+     "share": 0.00526,
+     "active": 618
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "size": 3965,
+   "label": "Swedish & Norwegian-language",
+   "posters": 1613,
+   "adult": false,
+   "main_lang": "Swedish & Norwegian",
+   "tags": [],
+   "words": [],
+   "langs": [
+    {
+     "lang": "sv",
+     "share": 0.324
+    },
+    {
+     "lang": "en",
+     "share": 0.308
+    },
+    {
+     "lang": "nb",
+     "share": 0.182
+    }
+   ],
+   "insularity": 0.675,
+   "stability": 0.859,
+   "growth": null,
+   "peak_hour": 8,
+   "swing": 8.68,
+   "clock": [
+    0.002353,
+    0.00145,
+    0.001477,
+    0.001204,
+    0.001496,
+    0.00281,
+    0.005681,
+    0.008081,
+    0.010454,
+    0.010139,
+    0.009336,
+    0.008614,
+    0.00774,
+    0.00603,
+    0.006064,
+    0.006,
+    0.005582,
+    0.005709,
+    0.006045,
+    0.005845,
+    0.006528,
+    0.006202,
+    0.005502,
+    0.003616
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.00558,
+     "active": 574
+    },
+    {
+     "h": 499433,
+     "share": 0.00571,
+     "active": 690
+    },
+    {
+     "h": 499434,
+     "share": 0.00604,
+     "active": 734
+    },
+    {
+     "h": 499435,
+     "share": 0.00585,
+     "active": 705
+    },
+    {
+     "h": 499436,
+     "share": 0.00653,
+     "active": 785
+    },
+    {
+     "h": 499437,
+     "share": 0.0062,
+     "active": 757
+    },
+    {
+     "h": 499438,
+     "share": 0.0055,
+     "active": 616
+    },
+    {
+     "h": 499439,
+     "share": 0.00362,
+     "active": 407
+    },
+    {
+     "h": 499440,
+     "share": 0.00235,
+     "active": 243
+    },
+    {
+     "h": 499441,
+     "share": 0.00145,
+     "active": 143
+    },
+    {
+     "h": 499442,
+     "share": 0.00148,
+     "active": 146
+    },
+    {
+     "h": 499443,
+     "share": 0.0012,
+     "active": 112
+    },
+    {
+     "h": 499444,
+     "share": 0.0015,
+     "active": 123
+    },
+    {
+     "h": 499445,
+     "share": 0.00281,
+     "active": 207
+    },
+    {
+     "h": 499446,
+     "share": 0.00568,
+     "active": 389
+    },
+    {
+     "h": 499447,
+     "share": 0.00808,
+     "active": 540
+    },
+    {
+     "h": 499448,
+     "share": 0.01045,
+     "active": 704
+    },
+    {
+     "h": 499449,
+     "share": 0.01014,
+     "active": 675
+    },
+    {
+     "h": 499450,
+     "share": 0.00934,
+     "active": 642
+    },
+    {
+     "h": 499451,
+     "share": 0.00861,
+     "active": 661
+    },
+    {
+     "h": 499452,
+     "share": 0.00774,
+     "active": 687
+    },
+    {
+     "h": 499453,
+     "share": 0.00603,
+     "active": 609
+    },
+    {
+     "h": 499454,
+     "share": 0.00606,
+     "active": 675
+    },
+    {
+     "h": 499455,
+     "share": 0.006,
+     "active": 705
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "size": 3872,
+   "label": "#beyondthegates · #btg · birthday",
+   "posters": 1954,
+   "adult": false,
+   "main_lang": "English",
+   "tags": [
+    {
+     "term": "beyondthegates",
+     "accounts": 58,
+     "lift": 79.6
+    },
+    {
+     "term": "btg",
+     "accounts": 38,
+     "lift": 83.6
+    },
+    {
+     "term": "gh",
+     "accounts": 29,
+     "lift": 67.6
+    },
+    {
+     "term": "days",
+     "accounts": 12,
+     "lift": 77.4
+    }
+   ],
+   "words": [
+    {
+     "term": "beyondthegates",
+     "accounts": 58,
+     "lift": 79.6
+    },
+    {
+     "term": "btg",
+     "accounts": 40,
+     "lift": 85.8
+    },
+    {
+     "term": "birthday",
+     "accounts": 76,
+     "lift": 5.9
+    },
+    {
+     "term": "shanice",
+     "accounts": 25,
+     "lift": 77.6
+    },
+    {
+     "term": "had",
+     "accounts": 168,
+     "lift": 1.8
+    },
+    {
+     "term": "happy",
+     "accounts": 110,
+     "lift": 2.3
+    },
+    {
+     "term": "black",
+     "accounts": 64,
+     "lift": 4.0
+    },
+    {
+     "term": "baby",
+     "accounts": 56,
+     "lift": 4.4
+    },
+    {
+     "term": "ain’t",
+     "accounts": 30,
+     "lift": 15.0
+    },
+    {
+     "term": "man",
+     "accounts": 98,
+     "lift": 2.2
+    }
+   ],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.976
+    },
+    {
+     "lang": "ja",
+     "share": 0.011
+    }
+   ],
+   "insularity": 0.498,
+   "stability": 0.709,
+   "growth": null,
+   "peak_hour": 1,
+   "swing": 2.98,
+   "clock": [
+    0.008028,
+    0.00864,
+    0.008559,
+    0.008095,
+    0.007625,
+    0.006216,
+    0.005272,
+    0.003592,
+    0.003044,
+    0.002899,
+    0.003127,
+    0.004001,
+    0.004799,
+    0.006119,
+    0.00707,
+    0.006681,
+    0.007547,
+    0.007132,
+    0.006794,
+    0.006832,
+    0.006528,
+    0.006628,
+    0.006672,
+    0.007197
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.00755,
+     "active": 776
+    },
+    {
+     "h": 499433,
+     "share": 0.00713,
+     "active": 862
+    },
+    {
+     "h": 499434,
+     "share": 0.00679,
+     "active": 825
+    },
+    {
+     "h": 499435,
+     "share": 0.00683,
+     "active": 824
+    },
+    {
+     "h": 499436,
+     "share": 0.00653,
+     "active": 785
+    },
+    {
+     "h": 499437,
+     "share": 0.00663,
+     "active": 809
+    },
+    {
+     "h": 499438,
+     "share": 0.00667,
+     "active": 747
+    },
+    {
+     "h": 499439,
+     "share": 0.0072,
+     "active": 810
+    },
+    {
+     "h": 499440,
+     "share": 0.00803,
+     "active": 829
+    },
+    {
+     "h": 499441,
+     "share": 0.00864,
+     "active": 852
+    },
+    {
+     "h": 499442,
+     "share": 0.00856,
+     "active": 846
+    },
+    {
+     "h": 499443,
+     "share": 0.0081,
+     "active": 753
+    },
+    {
+     "h": 499444,
+     "share": 0.00763,
+     "active": 627
+    },
+    {
+     "h": 499445,
+     "share": 0.00622,
+     "active": 458
+    },
+    {
+     "h": 499446,
+     "share": 0.00527,
+     "active": 361
+    },
+    {
+     "h": 499447,
+     "share": 0.00359,
+     "active": 240
+    },
+    {
+     "h": 499448,
+     "share": 0.00304,
+     "active": 205
+    },
+    {
+     "h": 499449,
+     "share": 0.0029,
+     "active": 193
+    },
+    {
+     "h": 499450,
+     "share": 0.00313,
+     "active": 215
+    },
+    {
+     "h": 499451,
+     "share": 0.004,
+     "active": 307
+    },
+    {
+     "h": 499452,
+     "share": 0.0048,
+     "active": 426
+    },
+    {
+     "h": 499453,
+     "share": 0.00612,
+     "active": 618
+    },
+    {
+     "h": 499454,
+     "share": 0.00707,
+     "active": 787
+    },
+    {
+     "h": 499455,
+     "share": 0.00668,
+     "active": 785
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "size": 3736,
+   "label": "#auspol · #nzpol · australia",
+   "posters": 1389,
+   "adult": false,
+   "main_lang": "English",
+   "tags": [
+    {
+     "term": "auspol",
+     "accounts": 49,
+     "lift": 99.5
+    },
+    {
+     "term": "nzpol",
+     "accounts": 19,
+     "lift": 106.7
+    },
+    {
+     "term": "springst",
+     "accounts": 11,
+     "lift": 100.2
+    }
+   ],
+   "words": [
+    {
+     "term": "auspol",
+     "accounts": 50,
+     "lift": 99.8
+    },
+    {
+     "term": "australia",
+     "accounts": 51,
+     "lift": 28.1
+    },
+    {
+     "term": "australian",
+     "accounts": 39,
+     "lift": 38.9
+    },
+    {
+     "term": "jess",
+     "accounts": 24,
+     "lift": 54.9
+    },
+    {
+     "term": "nzpol",
+     "accounts": 19,
+     "lift": 106.7
+    },
+    {
+     "term": "government",
+     "accounts": 56,
+     "lift": 4.7
+    },
+    {
+     "term": "israel",
+     "accounts": 41,
+     "lift": 8.0
+    },
+    {
+     "term": "victoria",
+     "accounts": 25,
+     "lift": 29.3
+    },
+    {
+     "term": "labor",
+     "accounts": 31,
+     "lift": 14.9
+    },
+    {
+     "term": "greens",
+     "accounts": 22,
+     "lift": 38.1
+    }
+   ],
+   "langs": [
+    {
+     "lang": "en",
+     "share": 0.987
+    }
+   ],
+   "insularity": 0.517,
+   "stability": 0.915,
+   "growth": null,
+   "peak_hour": 8,
+   "swing": 10.2,
+   "clock": [
+    0.007099,
+    0.007332,
+    0.007456,
+    0.00731,
+    0.008513,
+    0.009813,
+    0.01034,
+    0.010131,
+    0.010617,
+    0.009778,
+    0.008173,
+    0.005617,
+    0.003729,
+    0.001931,
+    0.001267,
+    0.001277,
+    0.001041,
+    0.001489,
+    0.0021,
+    0.003333,
+    0.004865,
+    0.005367,
+    0.00627,
+    0.006655
+   ],
+   "hourly": [
+    {
+     "h": 499432,
+     "share": 0.00104,
+     "active": 107
+    },
+    {
+     "h": 499433,
+     "share": 0.00149,
+     "active": 180
+    },
+    {
+     "h": 499434,
+     "share": 0.0021,
+     "active": 255
+    },
+    {
+     "h": 499435,
+     "share": 0.00333,
+     "active": 402
+    },
+    {
+     "h": 499436,
+     "share": 0.00486,
+     "active": 585
+    },
+    {
+     "h": 499437,
+     "share": 0.00537,
+     "active": 655
+    },
+    {
+     "h": 499438,
+     "share": 0.00627,
+     "active": 702
+    },
+    {
+     "h": 499439,
+     "share": 0.00666,
+     "active": 749
+    },
+    {
+     "h": 499440,
+     "share": 0.0071,
+     "active": 733
+    },
+    {
+     "h": 499441,
+     "share": 0.00733,
+     "active": 723
+    },
+    {
+     "h": 499442,
+     "share": 0.00746,
+     "active": 737
+    },
+    {
+     "h": 499443,
+     "share": 0.00731,
+     "active": 680
+    },
+    {
+     "h": 499444,
+     "share": 0.00851,
+     "active": 700
+    },
+    {
+     "h": 499445,
+     "share": 0.00981,
+     "active": 723
+    },
+    {
+     "h": 499446,
+     "share": 0.01034,
+     "active": 708
+    },
+    {
+     "h": 499447,
+     "share": 0.01013,
+     "active": 677
+    },
+    {
+     "h": 499448,
+     "share": 0.01062,
+     "active": 715
+    },
+    {
+     "h": 499449,
+     "share": 0.00978,
+     "active": 651
+    },
+    {
+     "h": 499450,
+     "share": 0.00817,
+     "active": 562
+    },
+    {
+     "h": 499451,
+     "share": 0.00562,
+     "active": 431
+    },
+    {
+     "h": 499452,
+     "share": 0.00373,
+     "active": 331
+    },
+    {
+     "h": 499453,
+     "share": 0.00193,
+     "active": 195
+    },
+    {
+     "h": 499454,
+     "share": 0.00127,
+     "active": 141
+    },
+    {
+     "h": 499455,
+     "share": 0.00128,
+     "active": 150
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "a": 0,
+   "b": 1,
+   "n": 256215
+  },
+  {
+   "a": 0,
+   "b": 2,
+   "n": 45761
+  },
+  {
+   "a": 0,
+   "b": 3,
+   "n": 32252
+  },
+  {
+   "a": 0,
+   "b": 4,
+   "n": 24266
+  },
+  {
+   "a": 0,
+   "b": 5,
+   "n": 35248
+  },
+  {
+   "a": 0,
+   "b": 6,
+   "n": 16473
+  },
+  {
+   "a": 0,
+   "b": 7,
+   "n": 3440
+  },
+  {
+   "a": 0,
+   "b": 8,
+   "n": 9495
+  },
+  {
+   "a": 0,
+   "b": 9,
+   "n": 16816
+  },
+  {
+   "a": 0,
+   "b": 10,
+   "n": 3977
+  },
+  {
+   "a": 0,
+   "b": 11,
+   "n": 20770
+  },
+  {
+   "a": 0,
+   "b": 12,
+   "n": 320
+  },
+  {
+   "a": 0,
+   "b": 13,
+   "n": 5990
+  },
+  {
+   "a": 0,
+   "b": 14,
+   "n": 337
+  },
+  {
+   "a": 0,
+   "b": 15,
+   "n": 15617
+  },
+  {
+   "a": 0,
+   "b": 16,
+   "n": 12201
+  },
+  {
+   "a": 0,
+   "b": 17,
+   "n": 999
+  },
+  {
+   "a": 0,
+   "b": 18,
+   "n": 2474
+  },
+  {
+   "a": 0,
+   "b": 19,
+   "n": 1417
+  },
+  {
+   "a": 1,
+   "b": 2,
+   "n": 313021
+  },
+  {
+   "a": 1,
+   "b": 3,
+   "n": 12218
+  },
+  {
+   "a": 1,
+   "b": 4,
+   "n": 2313
+  },
+  {
+   "a": 1,
+   "b": 5,
+   "n": 11577
+  },
+  {
+   "a": 1,
+   "b": 6,
+   "n": 64853
+  },
+  {
+   "a": 1,
+   "b": 7,
+   "n": 9732
+  },
+  {
+   "a": 1,
+   "b": 8,
+   "n": 6205
+  },
+  {
+   "a": 1,
+   "b": 9,
+   "n": 7900
+  },
+  {
+   "a": 1,
+   "b": 10,
+   "n": 6720
+  },
+  {
+   "a": 1,
+   "b": 11,
+   "n": 12191
+  },
+  {
+   "a": 1,
+   "b": 12,
+   "n": 25
+  },
+  {
+   "a": 1,
+   "b": 13,
+   "n": 3496
+  },
+  {
+   "a": 1,
+   "b": 14,
+   "n": 2627
+  },
+  {
+   "a": 1,
+   "b": 15,
+   "n": 1155
+  },
+  {
+   "a": 1,
+   "b": 16,
+   "n": 1408
+  },
+  {
+   "a": 1,
+   "b": 17,
+   "n": 4360
+  },
+  {
+   "a": 1,
+   "b": 18,
+   "n": 17472
+  },
+  {
+   "a": 1,
+   "b": 19,
+   "n": 9971
+  },
+  {
+   "a": 2,
+   "b": 3,
+   "n": 12726
+  },
+  {
+   "a": 2,
+   "b": 4,
+   "n": 2719
+  },
+  {
+   "a": 2,
+   "b": 5,
+   "n": 13855
+  },
+  {
+   "a": 2,
+   "b": 6,
+   "n": 89943
+  },
+  {
+   "a": 2,
+   "b": 7,
+   "n": 18719
+  },
+  {
+   "a": 2,
+   "b": 8,
+   "n": 4264
+  },
+  {
+   "a": 2,
+   "b": 9,
+   "n": 2888
+  },
+  {
+   "a": 2,
+   "b": 10,
+   "n": 8339
+  },
+  {
+   "a": 2,
+   "b": 11,
+   "n": 3504
+  },
+  {
+   "a": 2,
+   "b": 12,
+   "n": 66
+  },
+  {
+   "a": 2,
+   "b": 13,
+   "n": 1884
+  },
+  {
+   "a": 2,
+   "b": 14,
+   "n": 6767
+  },
+  {
+   "a": 2,
+   "b": 15,
+   "n": 448
+  },
+  {
+   "a": 2,
+   "b": 16,
+   "n": 1181
+  },
+  {
+   "a": 2,
+   "b": 17,
+   "n": 3816
+  },
+  {
+   "a": 2,
+   "b": 18,
+   "n": 16563
+  },
+  {
+   "a": 2,
+   "b": 19,
+   "n": 14680
+  },
+  {
+   "a": 3,
+   "b": 4,
+   "n": 371
+  },
+  {
+   "a": 3,
+   "b": 5,
+   "n": 16946
+  },
+  {
+   "a": 3,
+   "b": 6,
+   "n": 3253
+  },
+  {
+   "a": 3,
+   "b": 7,
+   "n": 567
+  },
+  {
+   "a": 3,
+   "b": 8,
+   "n": 3648
+  },
+  {
+   "a": 3,
+   "b": 9,
+   "n": 2591
+  },
+  {
+   "a": 3,
+   "b": 10,
+   "n": 400
+  },
+  {
+   "a": 3,
+   "b": 11,
+   "n": 888
+  },
+  {
+   "a": 3,
+   "b": 12,
+   "n": 260
+  },
+  {
+   "a": 3,
+   "b": 13,
+   "n": 198
+  },
+  {
+   "a": 3,
+   "b": 14,
+   "n": 45
+  },
+  {
+   "a": 3,
+   "b": 15,
+   "n": 3421
+  },
+  {
+   "a": 3,
+   "b": 16,
+   "n": 103
+  },
+  {
+   "a": 3,
+   "b": 17,
+   "n": 49
+  },
+  {
+   "a": 3,
+   "b": 18,
+   "n": 1882
+  },
+  {
+   "a": 3,
+   "b": 19,
+   "n": 198
+  },
+  {
+   "a": 4,
+   "b": 5,
+   "n": 2425
+  },
+  {
+   "a": 4,
+   "b": 6,
+   "n": 7931
+  },
+  {
+   "a": 4,
+   "b": 7,
+   "n": 370
+  },
+  {
+   "a": 4,
+   "b": 8,
+   "n": 505
+  },
+  {
+   "a": 4,
+   "b": 9,
+   "n": 570
+  },
+  {
+   "a": 4,
+   "b": 10,
+   "n": 366
+  },
+  {
+   "a": 4,
+   "b": 11,
+   "n": 1003
+  },
+  {
+   "a": 4,
+   "b": 12,
+   "n": 1574
+  },
+  {
+   "a": 4,
+   "b": 13,
+   "n": 593
+  },
+  {
+   "a": 4,
+   "b": 14,
+   "n": 77
+  },
+  {
+   "a": 4,
+   "b": 15,
+   "n": 33
+  },
+  {
+   "a": 4,
+   "b": 16,
+   "n": 221
+  },
+  {
+   "a": 4,
+   "b": 17,
+   "n": 31
+  },
+  {
+   "a": 4,
+   "b": 18,
+   "n": 60
+  },
+  {
+   "a": 4,
+   "b": 19,
+   "n": 79
+  },
+  {
+   "a": 5,
+   "b": 6,
+   "n": 5577
+  },
+  {
+   "a": 5,
+   "b": 7,
+   "n": 2050
+  },
+  {
+   "a": 5,
+   "b": 8,
+   "n": 709
+  },
+  {
+   "a": 5,
+   "b": 9,
+   "n": 1239
+  },
+  {
+   "a": 5,
+   "b": 10,
+   "n": 801
+  },
+  {
+   "a": 5,
+   "b": 11,
+   "n": 774
+  },
+  {
+   "a": 5,
+   "b": 12,
+   "n": 1584
+  },
+  {
+   "a": 5,
+   "b": 13,
+   "n": 308
+  },
+  {
+   "a": 5,
+   "b": 14,
+   "n": 101
+  },
+  {
+   "a": 5,
+   "b": 15,
+   "n": 390
+  },
+  {
+   "a": 5,
+   "b": 16,
+   "n": 155
+  },
+  {
+   "a": 5,
+   "b": 17,
+   "n": 53
+  },
+  {
+   "a": 5,
+   "b": 18,
+   "n": 586
+  },
+  {
+   "a": 5,
+   "b": 19,
+   "n": 189
+  },
+  {
+   "a": 6,
+   "b": 7,
+   "n": 6053
+  },
+  {
+   "a": 6,
+   "b": 8,
+   "n": 2212
+  },
+  {
+   "a": 6,
+   "b": 9,
+   "n": 1123
+  },
+  {
+   "a": 6,
+   "b": 10,
+   "n": 2152
+  },
+  {
+   "a": 6,
+   "b": 11,
+   "n": 2438
+  },
+  {
+   "a": 6,
+   "b": 12,
+   "n": 22
+  },
+  {
+   "a": 6,
+   "b": 13,
+   "n": 1932
+  },
+  {
+   "a": 6,
+   "b": 14,
+   "n": 1467
+  },
+  {
+   "a": 6,
+   "b": 15,
+   "n": 49
+  },
+  {
+   "a": 6,
+   "b": 16,
+   "n": 216
+  },
+  {
+   "a": 6,
+   "b": 17,
+   "n": 638
+  },
+  {
+   "a": 6,
+   "b": 18,
+   "n": 1491
+  },
+  {
+   "a": 6,
+   "b": 19,
+   "n": 1898
+  },
+  {
+   "a": 7,
+   "b": 8,
+   "n": 305
+  },
+  {
+   "a": 7,
+   "b": 9,
+   "n": 187
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "n": 483
+  },
+  {
+   "a": 7,
+   "b": 11,
+   "n": 348
+  },
+  {
+   "a": 7,
+   "b": 12,
+   "n": 6
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "n": 199
+  },
+  {
+   "a": 7,
+   "b": 14,
+   "n": 511
+  },
+  {
+   "a": 7,
+   "b": 15,
+   "n": 9
+  },
+  {
+   "a": 7,
+   "b": 16,
+   "n": 17
+  },
+  {
+   "a": 7,
+   "b": 17,
+   "n": 400
+  },
+  {
+   "a": 7,
+   "b": 18,
+   "n": 254
+  },
+  {
+   "a": 7,
+   "b": 19,
+   "n": 181
+  },
+  {
+   "a": 8,
+   "b": 9,
+   "n": 625
+  },
+  {
+   "a": 8,
+   "b": 10,
+   "n": 623
+  },
+  {
+   "a": 8,
+   "b": 11,
+   "n": 270
+  },
+  {
+   "a": 8,
+   "b": 12,
+   "n": 6
+  },
+  {
+   "a": 8,
+   "b": 13,
+   "n": 154
+  },
+  {
+   "a": 8,
+   "b": 14,
+   "n": 128
+  },
+  {
+   "a": 8,
+   "b": 15,
+   "n": 18
+  },
+  {
+   "a": 8,
+   "b": 16,
+   "n": 41
+  },
+  {
+   "a": 8,
+   "b": 17,
+   "n": 76
+  },
+  {
+   "a": 8,
+   "b": 18,
+   "n": 115
+  },
+  {
+   "a": 8,
+   "b": 19,
+   "n": 48
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "n": 148
+  },
+  {
+   "a": 9,
+   "b": 11,
+   "n": 1337
+  },
+  {
+   "a": 9,
+   "b": 12,
+   "n": 5
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "n": 176
+  },
+  {
+   "a": 9,
+   "b": 14,
+   "n": 50
+  },
+  {
+   "a": 9,
+   "b": 15,
+   "n": 26
+  },
+  {
+   "a": 9,
+   "b": 16,
+   "n": 101
+  },
+  {
+   "a": 9,
+   "b": 17,
+   "n": 33
+  },
+  {
+   "a": 9,
+   "b": 18,
+   "n": 165
+  },
+  {
+   "a": 9,
+   "b": 19,
+   "n": 44
+  },
+  {
+   "a": 10,
+   "b": 11,
+   "n": 147
+  },
+  {
+   "a": 10,
+   "b": 12,
+   "n": 1
+  },
+  {
+   "a": 10,
+   "b": 13,
+   "n": 146
+  },
+  {
+   "a": 10,
+   "b": 14,
+   "n": 139
+  },
+  {
+   "a": 10,
+   "b": 15,
+   "n": 3
+  },
+  {
+   "a": 10,
+   "b": 16,
+   "n": 5
+  },
+  {
+   "a": 10,
+   "b": 17,
+   "n": 70
+  },
+  {
+   "a": 10,
+   "b": 18,
+   "n": 125
+  },
+  {
+   "a": 10,
+   "b": 19,
+   "n": 74
+  },
+  {
+   "a": 11,
+   "b": 12,
+   "n": 2
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "n": 256
+  },
+  {
+   "a": 11,
+   "b": 14,
+   "n": 36
+  },
+  {
+   "a": 11,
+   "b": 15,
+   "n": 51
+  },
+  {
+   "a": 11,
+   "b": 16,
+   "n": 624
+  },
+  {
+   "a": 11,
+   "b": 17,
+   "n": 41
+  },
+  {
+   "a": 11,
+   "b": 18,
+   "n": 457
+  },
+  {
+   "a": 11,
+   "b": 19,
+   "n": 88
+  },
+  {
+   "a": 12,
+   "b": 13,
+   "n": 5
+  },
+  {
+   "a": 12,
+   "b": 15,
+   "n": 2
+  },
+  {
+   "a": 12,
+   "b": 18,
+   "n": 2
+  },
+  {
+   "a": 12,
+   "b": 19,
+   "n": 2
+  },
+  {
+   "a": 13,
+   "b": 14,
+   "n": 38
+  },
+  {
+   "a": 13,
+   "b": 15,
+   "n": 34
+  },
+  {
+   "a": 13,
+   "b": 16,
+   "n": 37
+  },
+  {
+   "a": 13,
+   "b": 17,
+   "n": 77
+  },
+  {
+   "a": 13,
+   "b": 18,
+   "n": 67
+  },
+  {
+   "a": 13,
+   "b": 19,
+   "n": 91
+  },
+  {
+   "a": 14,
+   "b": 15,
+   "n": 2
+  },
+  {
+   "a": 14,
+   "b": 16,
+   "n": 6
+  },
+  {
+   "a": 14,
+   "b": 17,
+   "n": 123
+  },
+  {
+   "a": 14,
+   "b": 18,
+   "n": 45
+  },
+  {
+   "a": 14,
+   "b": 19,
+   "n": 56
+  },
+  {
+   "a": 15,
+   "b": 16,
+   "n": 90
+  },
+  {
+   "a": 15,
+   "b": 17,
+   "n": 6
+  },
+  {
+   "a": 15,
+   "b": 18,
+   "n": 25
+  },
+  {
+   "a": 15,
+   "b": 19,
+   "n": 6
+  },
+  {
+   "a": 16,
+   "b": 17,
+   "n": 4
+  },
+  {
+   "a": 16,
+   "b": 18,
+   "n": 35
+  },
+  {
+   "a": 16,
+   "b": 19,
+   "n": 13
+  },
+  {
+   "a": 17,
+   "b": 18,
+   "n": 31
+  },
+  {
+   "a": 17,
+   "b": 19,
+   "n": 94
+  },
+  {
+   "a": 18,
+   "b": 19,
+   "n": 83
+  }
+ ]
+}
